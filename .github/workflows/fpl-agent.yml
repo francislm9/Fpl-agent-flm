@@ -1,0 +1,34 @@
+name: FPL pre-deadline brief
+
+on:
+  schedule:
+    # Every day at 15:17 UTC (10:17 ET). The script only posts on the run that lands
+    # 12-36 h before the deadline, i.e. once per gameweek, about a day ahead.
+    - cron: '17 15 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Send the brief now, even if the deadline is not ~1 day away'
+        type: boolean
+        default: true
+      free_transfers:
+        description: 'Override free transfers (leave blank to estimate)'
+        required: false
+        default: ''
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Build and post the plan
+        run: node fpl-agent.js
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          FPL_TEAM_ID: '1730103'
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+          FREE_TRANSFERS: ${{ github.event.inputs.free_transfers || vars.FREE_TRANSFERS || '' }}
