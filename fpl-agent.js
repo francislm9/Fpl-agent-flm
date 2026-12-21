@@ -8,6 +8,8 @@
  *   3. searches 0 / 1 / 2 transfer options (hits allowed when the net gain is worth it)
  *   4. picks the best XI, bench order, captain and vice for the coming gameweek
  *   5. posts the plan to Slack
+ * Every daily run also writes plan.json (committed by the workflow) so the Maestro app can show the
+ * current plan on its FPL card: raw.githubusercontent.com/francislm9/Fpl-agent-flm/main/plan.json
  *
  * Env vars:
  *   SLACK_WEBHOOK_URL  Slack Incoming Webhook (if missing, prints to console = dry run)
@@ -16,6 +18,7 @@
  *   FREE_TRANSFERS     override the estimated number of free transfers (1-5)
  *   HORIZON            gameweeks to look ahead for transfers (default 3)
  *   FPL_DATA_DIR       read JSON from a local folder instead of the API (testing)
+ *   PLAN_FILE          where to write the app feed (default plan.json; empty string = don't write)
  */
 
 const fs = require('fs');
@@ -28,6 +31,7 @@ const FORCE = String(process.env.FORCE).toLowerCase() === 'true';
 const HORIZON = Math.max(1, Number(process.env.HORIZON || 3));
 const DATA_DIR = process.env.FPL_DATA_DIR || '';
 const NOW = process.env.FPL_NOW ? new Date(process.env.FPL_NOW) : new Date();
+const PLAN_FILE = process.env.PLAN_FILE === undefined ? 'plan.json' : process.env.PLAN_FILE;
 
 // Send window: the daily run that lands 12-36 h before the deadline posts (exactly one run per deadline).
 const WINDOW_MIN_H = 12;
@@ -315,9 +319,7 @@ async function main() {
   if (!next) return console.log('No upcoming gameweek — nothing to do.');
   const deadline = new Date(next.deadline_time);
   const hoursLeft = (deadline - NOW) / 36e5;
-  if (!FORCE && (hoursLeft < WINDOW_MIN_H || hoursLeft >= WINDOW_MAX_H)) {
-    return console.log(`GW${next.id} deadline in ${hoursLeft.toFixed(1)}h — outside the ${WINDOW_MIN_H}-${WINDOW_MAX_H}h send window. Skipping.`);
-  }
+  const inWindow = FORCE || (hoursLeft >= WINDOW_MIN_H && hoursLeft < WINDOW_MAX_H);
   const current = boot.events.find(e => e.is_current);
   if (!current) return console.log('Season has not started yet — no squad to analyse.');
 
@@ -354,6 +356,27 @@ async function main() {
     teamName: entry.name || `Team ${TEAM_ID}`, chipsLeft,
   });
 
+  if (PLAN_FILE) {
+    const slim = q => ({ name: q.name, pos: POS[q.pos], xp: +q.xp[0].toFixed(1), cost: q.cost / 10,
+      fixtures: q.fixtures, chance: q.status === 'a' && (q.chance == null || q.chance === 100) ? null : (q.chance ?? 0),
+      news: q.news || '' });
+    const pk = decision.pick, r = decision.runnerUp;
+    const plan = {
+      generated_at: NOW.toISOString(), team: entry.name || `Team ${TEAM_ID}`, gw: next.id,
+      deadline: deadline.toISOString(), horizon, free_transfers: ft, ft_estimated: estimated, bank: bank / 10,
+      transfers: pk.outs.map((o, i) => ({ out: slim(o), in: slim(pk.ins[i]) })),
+      gain: +pk.gain.toFixed(1), hits: pk.hits, net: +pk.net.toFixed(1), bank_after: decision.bankAfter / 10,
+      roll: pk.outs.length === 0,
+      best_alternative: pk.outs.length === 0 && r ? { out: r.outs[0].name, in: r.ins[0].name, gain: +r.gain.toFixed(1) } : null,
+      captain: lineup.captain.name, vice: lineup.vice.name, formation: lineup.formation,
+      xi_points: +lineup.total.toFixed(1), xi: lineup.xi.map(slim), bench: lineup.bench.map(slim), chips_left: chipsLeft,
+    };
+    fs.writeFileSync(PLAN_FILE, JSON.stringify(plan, null, 1) + '\n');
+    console.log(`Wrote ${PLAN_FILE} for GW${next.id}.`);
+  }
+  if (!inWindow) {
+    return console.log(`GW${next.id} deadline in ${hoursLeft.toFixed(1)}h — outside the ${WINDOW_MIN_H}-${WINDOW_MAX_H}h send window. Plan saved, no Slack post.`);
+  }
   if (!WEBHOOK) {
     console.log('SLACK_WEBHOOK_URL not set — dry run:\n\n' + text);
     return;

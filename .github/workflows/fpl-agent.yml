@@ -4,6 +4,7 @@ on:
   schedule:
     # Every day at 15:17 UTC (10:17 ET). The script only posts on the run that lands
     # 12-36 h before the deadline, i.e. once per gameweek, about a day ahead.
+    # Every run refreshes plan.json (read by the Maestro app's FPL card).
     - cron: '17 15 * * *'
   workflow_dispatch:
     inputs:
@@ -15,6 +16,9 @@ on:
         description: 'Override free transfers (leave blank to estimate)'
         required: false
         default: ''
+
+permissions:
+  contents: write   # lets the run commit plan.json for the Maestro app
 
 jobs:
   brief:
@@ -32,3 +36,13 @@ jobs:
           FPL_TEAM_ID: '1730103'
           FORCE: ${{ github.event.inputs.force || 'false' }}
           FREE_TRANSFERS: ${{ github.event.inputs.free_transfers || vars.FREE_TRANSFERS || '' }}
+      - name: Save plan.json for the Maestro app
+        if: always()
+        run: |
+          if [ ! -f plan.json ]; then echo "no plan.json"; exit 0; fi
+          git add plan.json
+          if git diff --cached --quiet; then echo "plan.json unchanged"; exit 0; fi
+          git config user.name "fpl-agent"
+          git config user.email "fpl-agent@users.noreply.github.com"
+          git commit -m "Update FPL plan"
+          git push
