@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:37:10.384Z",
+ "generated_at": "2026-12-22T20:50:54.152Z",
  "team": "RetroFoot",
  "gw": 17,
  "deadline": "2026-12-26T11:00:00.000Z",
@@ -12,7 +12,7 @@
    "out": {
     "name": "Groß",
     "pos": "MID",
-    "xp": 5,
+    "xp": 5.2,
     "cost": 6.4,
     "fixtures": 1,
     "chance": null,
@@ -33,7 +33,7 @@
     "name": "Tavernier",
     "pos": "MID",
     "xp": 3.6,
-    "cost": 6.9,
+    "cost": 6.8,
     "fixtures": 1,
     "chance": null,
     "news": ""
@@ -49,22 +49,22 @@
    }
   }
  ],
- "gain": 30.5,
+ "gain": 30,
  "hits": 1,
- "net": 26.5,
- "bank_after": 4,
+ "net": 26,
+ "bank_after": 3.9,
  "roll": false,
  "best_alternative": null,
  "captain": "Barnes",
  "vice": "Alysson",
  "formation": "3-4-3",
- "xi_points": 80,
+ "xi_points": 80.1,
  "xi": [
   {
    "name": "Verbruggen",
    "pos": "GK",
-   "xp": 5.5,
-   "cost": 4.9,
+   "xp": 6.2,
+   "cost": 5,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -79,19 +79,19 @@
    "news": ""
   },
   {
-   "name": "Ajer",
+   "name": "Vuskovic",
    "pos": "DEF",
-   "xp": 4.3,
-   "cost": 4.7,
+   "xp": 5,
+   "cost": 5.6,
    "fixtures": 1,
    "chance": null,
    "news": ""
   },
   {
-   "name": "Vuskovic",
+   "name": "Ajer",
    "pos": "DEF",
-   "xp": 4.2,
-   "cost": 5.6,
+   "xp": 4.3,
+   "cost": 4.7,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -117,7 +117,7 @@
   {
    "name": "Wirtz",
    "pos": "MID",
-   "xp": 7,
+   "xp": 5.6,
    "cost": 8.1,
    "fixtures": 1,
    "chance": null,
