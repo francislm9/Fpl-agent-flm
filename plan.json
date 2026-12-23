@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:50:54.152Z",
+ "generated_at": "2026-12-23T20:39:13.215Z",
  "team": "RetroFoot",
  "gw": 17,
  "deadline": "2026-12-26T11:00:00.000Z",
@@ -22,7 +22,7 @@
     "name": "Barnes",
     "pos": "MID",
     "xp": 9.4,
-    "cost": 6.5,
+    "cost": 6.6,
     "fixtures": 1,
     "chance": null,
     "news": ""
@@ -42,7 +42,7 @@
     "name": "Alysson",
     "pos": "MID",
     "xp": 8.4,
-    "cost": 5,
+    "cost": 5.1,
     "fixtures": 1,
     "chance": null,
     "news": ""
@@ -52,13 +52,13 @@
  "gain": 30,
  "hits": 1,
  "net": 26,
- "bank_after": 3.9,
+ "bank_after": 3.7,
  "roll": false,
  "best_alternative": null,
  "captain": "Barnes",
  "vice": "Alysson",
  "formation": "3-4-3",
- "xi_points": 80.1,
+ "xi_points": 79.8,
  "xi": [
   {
    "name": "Verbruggen",
@@ -73,7 +73,7 @@
    "name": "Muharemović",
    "pos": "DEF",
    "xp": 5.4,
-   "cost": 5.4,
+   "cost": 5.5,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -90,7 +90,7 @@
   {
    "name": "Ajer",
    "pos": "DEF",
-   "xp": 4.3,
+   "xp": 4,
    "cost": 4.7,
    "fixtures": 1,
    "chance": null,
@@ -100,7 +100,7 @@
    "name": "Barnes",
    "pos": "MID",
    "xp": 9.4,
-   "cost": 6.5,
+   "cost": 6.6,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -109,7 +109,7 @@
    "name": "Alysson",
    "pos": "MID",
    "xp": 8.4,
-   "cost": 5,
+   "cost": 5.1,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -154,7 +154,7 @@
    "name": "N.Jackson",
    "pos": "FWD",
    "xp": 5.4,
-   "cost": 7.1,
+   "cost": 7,
    "fixtures": 1,
    "chance": null,
    "news": ""
