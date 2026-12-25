@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:38:34.506Z",
+ "generated_at": "2026-12-25T20:32:30.397Z",
  "team": "RetroFoot",
  "gw": 17,
  "deadline": "2026-12-26T11:00:00.000Z",
@@ -192,7 +192,7 @@
    "name": "Konsa",
    "pos": "DEF",
    "xp": 1,
-   "cost": 4.6,
+   "cost": 4.5,
    "fixtures": 1,
    "chance": null,
    "news": ""
