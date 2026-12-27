@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T19:24:26.551Z",
+ "generated_at": "2026-12-27T19:43:03.233Z",
  "team": "RetroFoot",
  "gw": 18,
  "deadline": "2026-12-29T18:00:00.000Z",
@@ -12,8 +12,8 @@
    "out": {
     "name": "Rogers",
     "pos": "MID",
-    "xp": 3.2,
-    "cost": 8,
+    "xp": 4,
+    "cost": 8.1,
     "fixtures": 1,
     "chance": null,
     "news": ""
@@ -22,7 +22,7 @@
     "name": "Manzambi",
     "pos": "MID",
     "xp": 7,
-    "cost": 6.2,
+    "cost": 6.3,
     "fixtures": 1,
     "chance": null,
     "news": ""
@@ -33,32 +33,32 @@
     "name": "Tavernier",
     "pos": "MID",
     "xp": 3.3,
-    "cost": 6.8,
+    "cost": 6.7,
     "fixtures": 1,
     "chance": null,
     "news": ""
    },
    "in": {
-    "name": "Maddison",
+    "name": "Barnes",
     "pos": "MID",
-    "xp": 6.7,
-    "cost": 6.2,
+    "xp": 8.2,
+    "cost": 6.6,
     "fixtures": 1,
     "chance": null,
     "news": ""
    }
   }
  ],
- "gain": 24.4,
+ "gain": 20.8,
  "hits": 1,
- "net": 20.4,
- "bank_after": 3.5,
+ "net": 16.8,
+ "bank_after": 3,
  "roll": false,
  "best_alternative": null,
- "captain": "Manzambi",
- "vice": "Haaland",
+ "captain": "Haaland",
+ "vice": "Barnes",
  "formation": "3-5-2",
- "xi_points": 69,
+ "xi_points": 75,
  "xi": [
   {
    "name": "Verbruggen",
@@ -90,8 +90,17 @@
   {
    "name": "Ajer",
    "pos": "DEF",
-   "xp": 4.3,
+   "xp": 4.5,
    "cost": 4.7,
+   "fixtures": 1,
+   "chance": null,
+   "news": ""
+  },
+  {
+   "name": "Barnes",
+   "pos": "MID",
+   "xp": 8.2,
+   "cost": 6.6,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -100,16 +109,16 @@
    "name": "Manzambi",
    "pos": "MID",
    "xp": 7,
-   "cost": 6.2,
+   "cost": 6.3,
    "fixtures": 1,
    "chance": null,
    "news": ""
   },
   {
-   "name": "Maddison",
+   "name": "Gibbs-White",
    "pos": "MID",
-   "xp": 6.7,
-   "cost": 6.2,
+   "xp": 5,
+   "cost": 8,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -133,18 +142,9 @@
    "news": ""
   },
   {
-   "name": "Gibbs-White",
-   "pos": "MID",
-   "xp": 4.7,
-   "cost": 8,
-   "fixtures": 1,
-   "chance": null,
-   "news": ""
-  },
-  {
    "name": "Haaland",
    "pos": "FWD",
-   "xp": 7,
+   "xp": 9,
    "cost": 15.9,
    "fixtures": 1,
    "chance": null,
@@ -164,7 +164,7 @@
   {
    "name": "Kinsky",
    "pos": "GK",
-   "xp": 3.8,
+   "xp": 4,
    "cost": 4.5,
    "fixtures": 1,
    "chance": null,
@@ -174,7 +174,7 @@
    "name": "Van Hecke",
    "pos": "DEF",
    "xp": 3.5,
-   "cost": 5.2,
+   "cost": 5.1,
    "fixtures": 1,
    "chance": null,
    "news": ""
