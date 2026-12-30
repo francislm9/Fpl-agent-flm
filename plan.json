@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T21:49:34.644Z",
+ "generated_at": "2026-12-30T21:19:19.441Z",
  "team": "RetroFoot",
  "gw": 19,
  "deadline": "2027-01-01T18:30:00.000Z",
@@ -12,7 +12,7 @@
    "out": {
     "name": "Ajer",
     "pos": "DEF",
-    "xp": 2.2,
+    "xp": 2.5,
     "cost": 4.8,
     "fixtures": 1,
     "chance": null,
@@ -30,10 +30,10 @@
   },
   {
    "out": {
-    "name": "Gibbs-White",
+    "name": "Tavernier",
     "pos": "MID",
-    "xp": 2.8,
-    "cost": 7.9,
+    "xp": 1.8,
+    "cost": 6.7,
     "fixtures": 1,
     "chance": null,
     "news": ""
@@ -41,7 +41,7 @@
    "in": {
     "name": "Barnes",
     "pos": "MID",
-    "xp": 6.7,
+    "xp": 9.2,
     "cost": 6.7,
     "fixtures": 1,
     "chance": null,
@@ -50,19 +50,19 @@
   },
   {
    "out": {
-    "name": "Thiago",
-    "pos": "FWD",
-    "xp": 3,
-    "cost": 7.9,
+    "name": "Wirtz",
+    "pos": "MID",
+    "xp": 4.5,
+    "cost": 8,
     "fixtures": 1,
     "chance": null,
     "news": ""
    },
    "in": {
-    "name": "N.Jackson",
-    "pos": "FWD",
-    "xp": 5.7,
-    "cost": 7,
+    "name": "Caicedo",
+    "pos": "MID",
+    "xp": 6,
+    "cost": 5.3,
     "fixtures": 1,
     "chance": null,
     "news": ""
@@ -70,35 +70,35 @@
   },
   {
    "out": {
-    "name": "Konsa",
-    "pos": "DEF",
-    "xp": 0.7,
-    "cost": 4.5,
+    "name": "Gibbs-White",
+    "pos": "MID",
+    "xp": 4.2,
+    "cost": 7.9,
     "fixtures": 1,
     "chance": null,
     "news": ""
    },
    "in": {
-    "name": "Elvedi",
-    "pos": "DEF",
-    "xp": 6.2,
-    "cost": 4.5,
+    "name": "Manzambi",
+    "pos": "MID",
+    "xp": 6,
+    "cost": 6.3,
     "fixtures": 1,
     "chance": null,
     "news": ""
    }
   }
  ],
- "gain": 37.4,
+ "gain": 45.8,
  "hits": 2,
- "net": 29.4,
- "bank_after": 3,
+ "net": 37.8,
+ "bank_after": 5.2,
  "roll": false,
  "best_alternative": null,
- "captain": "Haaland",
- "vice": "Mosquera",
- "formation": "4-3-3",
- "xi_points": 72.7,
+ "captain": "Barnes",
+ "vice": "Haaland",
+ "formation": "3-4-3",
+ "xi_points": 78,
  "xi": [
   {
    "name": "Verbruggen",
@@ -119,19 +119,10 @@
    "news": ""
   },
   {
-   "name": "Elvedi",
-   "pos": "DEF",
-   "xp": 6.2,
-   "cost": 4.5,
-   "fixtures": 1,
-   "chance": null,
-   "news": ""
-  },
-  {
    "name": "Vuskovic",
    "pos": "DEF",
    "xp": 6,
-   "cost": 5.6,
+   "cost": 5.7,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -148,8 +139,26 @@
   {
    "name": "Barnes",
    "pos": "MID",
-   "xp": 6.7,
+   "xp": 9.2,
    "cost": 6.7,
+   "fixtures": 1,
+   "chance": null,
+   "news": ""
+  },
+  {
+   "name": "Caicedo",
+   "pos": "MID",
+   "xp": 6,
+   "cost": 5.3,
+   "fixtures": 1,
+   "chance": null,
+   "news": ""
+  },
+  {
+   "name": "Manzambi",
+   "pos": "MID",
+   "xp": 6,
+   "cost": 6.3,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -159,15 +168,6 @@
    "pos": "MID",
    "xp": 5.3,
    "cost": 6.4,
-   "fixtures": 1,
-   "chance": null,
-   "news": ""
-  },
-  {
-   "name": "Wirtz",
-   "pos": "MID",
-   "xp": 3.7,
-   "cost": 8.1,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -185,16 +185,16 @@
    "name": "Calvert-Lewin",
    "pos": "FWD",
    "xp": 6,
-   "cost": 6.5,
+   "cost": 6.6,
    "fixtures": 1,
    "chance": null,
    "news": ""
   },
   {
-   "name": "N.Jackson",
+   "name": "Thiago",
    "pos": "FWD",
-   "xp": 5.7,
-   "cost": 7,
+   "xp": 5,
+   "cost": 8,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -213,7 +213,7 @@
   {
    "name": "Rogers",
    "pos": "MID",
-   "xp": 3.7,
+   "xp": 3.8,
    "cost": 8.1,
    "fixtures": 1,
    "chance": null,
@@ -229,10 +229,10 @@
    "news": ""
   },
   {
-   "name": "Tavernier",
-   "pos": "MID",
-   "xp": 1.7,
-   "cost": 6.7,
+   "name": "Konsa",
+   "pos": "DEF",
+   "xp": 0.7,
+   "cost": 4.5,
    "fixtures": 1,
    "chance": null,
    "news": ""
