@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:19:19.441Z",
+ "generated_at": "2026-12-31T21:22:46.759Z",
  "team": "RetroFoot",
  "gw": 19,
  "deadline": "2027-01-01T18:30:00.000Z",
@@ -8,6 +8,46 @@
  "ft_estimated": true,
  "bank": 1.1,
  "transfers": [
+  {
+   "out": {
+    "name": "Gibbs-White",
+    "pos": "MID",
+    "xp": 4.3,
+    "cost": 7.9,
+    "fixtures": 1,
+    "chance": null,
+    "news": ""
+   },
+   "in": {
+    "name": "Barnes",
+    "pos": "MID",
+    "xp": 9.2,
+    "cost": 6.8,
+    "fixtures": 1,
+    "chance": null,
+    "news": ""
+   }
+  },
+  {
+   "out": {
+    "name": "Tavernier",
+    "pos": "MID",
+    "xp": 1.8,
+    "cost": 6.6,
+    "fixtures": 1,
+    "chance": null,
+    "news": ""
+   },
+   "in": {
+    "name": "Caicedo",
+    "pos": "MID",
+    "xp": 7,
+    "cost": 5.3,
+    "fixtures": 1,
+    "chance": null,
+    "news": ""
+   }
+  },
   {
    "out": {
     "name": "Ajer",
@@ -30,50 +70,10 @@
   },
   {
    "out": {
-    "name": "Tavernier",
+    "name": "Groß",
     "pos": "MID",
-    "xp": 1.8,
-    "cost": 6.7,
-    "fixtures": 1,
-    "chance": null,
-    "news": ""
-   },
-   "in": {
-    "name": "Barnes",
-    "pos": "MID",
-    "xp": 9.2,
-    "cost": 6.7,
-    "fixtures": 1,
-    "chance": null,
-    "news": ""
-   }
-  },
-  {
-   "out": {
-    "name": "Wirtz",
-    "pos": "MID",
-    "xp": 4.5,
-    "cost": 8,
-    "fixtures": 1,
-    "chance": null,
-    "news": ""
-   },
-   "in": {
-    "name": "Caicedo",
-    "pos": "MID",
-    "xp": 6,
-    "cost": 5.3,
-    "fixtures": 1,
-    "chance": null,
-    "news": ""
-   }
-  },
-  {
-   "out": {
-    "name": "Gibbs-White",
-    "pos": "MID",
-    "xp": 4.2,
-    "cost": 7.9,
+    "xp": 5.3,
+    "cost": 6.4,
     "fixtures": 1,
     "chance": null,
     "news": ""
@@ -81,24 +81,24 @@
    "in": {
     "name": "Manzambi",
     "pos": "MID",
-    "xp": 6,
-    "cost": 6.3,
+    "xp": 6.2,
+    "cost": 6.4,
     "fixtures": 1,
     "chance": null,
     "news": ""
    }
   }
  ],
- "gain": 45.8,
+ "gain": 45.2,
  "hits": 2,
- "net": 37.8,
- "bank_after": 5.2,
+ "net": 37.2,
+ "bank_after": 3.3,
  "roll": false,
  "best_alternative": null,
  "captain": "Barnes",
  "vice": "Haaland",
- "formation": "3-4-3",
- "xi_points": 78,
+ "formation": "3-5-2",
+ "xi_points": 81.5,
  "xi": [
   {
    "name": "Verbruggen",
@@ -140,7 +140,7 @@
    "name": "Barnes",
    "pos": "MID",
    "xp": 9.2,
-   "cost": 6.7,
+   "cost": 6.8,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -148,8 +148,26 @@
   {
    "name": "Caicedo",
    "pos": "MID",
-   "xp": 6,
+   "xp": 7,
    "cost": 5.3,
+   "fixtures": 1,
+   "chance": null,
+   "news": ""
+  },
+  {
+   "name": "Wirtz",
+   "pos": "MID",
+   "xp": 6.3,
+   "cost": 8,
+   "fixtures": 1,
+   "chance": null,
+   "news": ""
+  },
+  {
+   "name": "Rogers",
+   "pos": "MID",
+   "xp": 6.3,
+   "cost": 8.1,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -157,16 +175,7 @@
   {
    "name": "Manzambi",
    "pos": "MID",
-   "xp": 6,
-   "cost": 6.3,
-   "fixtures": 1,
-   "chance": null,
-   "news": ""
-  },
-  {
-   "name": "Groß",
-   "pos": "MID",
-   "xp": 5.3,
+   "xp": 6.2,
    "cost": 6.4,
    "fixtures": 1,
    "chance": null,
@@ -189,15 +198,6 @@
    "fixtures": 1,
    "chance": null,
    "news": ""
-  },
-  {
-   "name": "Thiago",
-   "pos": "FWD",
-   "xp": 5,
-   "cost": 8,
-   "fixtures": 1,
-   "chance": null,
-   "news": ""
   }
  ],
  "bench": [
@@ -211,10 +211,10 @@
    "news": ""
   },
   {
-   "name": "Rogers",
-   "pos": "MID",
-   "xp": 3.8,
-   "cost": 8.1,
+   "name": "Thiago",
+   "pos": "FWD",
+   "xp": 5.5,
+   "cost": 8,
    "fixtures": 1,
    "chance": null,
    "news": ""
@@ -231,7 +231,7 @@
   {
    "name": "Konsa",
    "pos": "DEF",
-   "xp": 0.7,
+   "xp": 0.8,
    "cost": 4.5,
    "fixtures": 1,
    "chance": null,
